@@ -1,0 +1,7 @@
+$ sudo dmesg -T | grep -iE 'out of memory|oom|killed process'
+[Sun Nov 22 18:07:25 2026] python3 invoked oom-killer: gfp_mask=0x140dca(GFP_HIGHUSER_MOVABLE|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=0
+[Sun Nov 22 18:07:25 2026]  oom_kill_process.cold+0x8/0xac
+[Sun Nov 22 18:07:25 2026]  __alloc_pages_may_oom+0x10a/0x1d0
+[Sun Nov 22 18:07:25 2026] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[Sun Nov 22 18:07:25 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/session-3.scope,task=python3,pid=3189,uid=1000
+[Sun Nov 22 18:07:25 2026] Out of memory: Killed process 3189 (python3) total-vm:3436788kB, anon-rss:1294996kB, file-rss:2460kB, shmem-rss:0kB, UID:1000 pgtables:6628kB oom_score_adj:0

@@ -1,0 +1,22 @@
+=== 1. BEFORE MEMORY STRESS TEST (Sun Nov 22 18:03:03 2026) ===
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       475Mi       574Mi       1.3Mi       700Mi       1.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+=== 2. DURING MEMORY STRESS TEST (Sun Nov 22 18:07:03 2026) ===
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       1.5Gi        84Mi       168Ki       145Mi        81Mi
+Swap:          2.0Gi       737Mi       1.3Gi
+
+=== 3. AFTER OOM KILLER TERMINATED PYTHON3 (Sun Nov 22 18:07:25 2026) ===
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           1.6Gi       391Mi       1.2Gi       168Ki       128Mi       1.2Gi
+Swap:          2.0Gi        41Mi       2.0Gi
+
+=== OBSERVATIONS ===
+- Before the test, 1.1Gi of RAM was available and Swap usage was 0B.
+- During the Python allocation loop, available RAM dropped to 81Mi and the kernel paged out 737Mi to Swap (causing disk thrashing).
+- Once both RAM and Swap pressure reached critical levels, the Linux OOM killer terminated the python3 process (PID 3189), immediately freeing RAM back to 1.2Gi available.

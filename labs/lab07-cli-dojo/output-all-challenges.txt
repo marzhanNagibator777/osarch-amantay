@@ -1,0 +1,138 @@
+===== #01 ===== 
+C:\Windows\System32
+===== #02 ===== 
+DESKTOP-5R7DG2G
+desktop-5r7dg2g\marzhan
+===== #03 ===== 
+A subdirectory or file C:\dojo\logs\old already exists.
+Error occurred while processing: C:\dojo\logs\old.
+A subdirectory or file C:\dojo\backup already exists.
+Error occurred while processing: C:\dojo\backup.
+===== #04 ===== 
+dojo started 
+09:49 PM
+===== #05 ===== 
+C:\Windows\System32\PING.EXE
+===== #06 ===== 
+   Primary Dns Suffix  . . . . . . . : 
+   Connection-specific DNS Suffix  . : localdomain
+   IPv4 Address. . . . . . . . . . . : 192.168.140.133(Preferred) 
+   Default Gateway . . . . . . . . . : 192.168.140.2
+   DNS Servers . . . . . . . . . . . : 192.168.140.2
+===== #07 ===== 
+
+---------- C:\DOJO\PROCS.TXT: 141
+===== #08 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Notepad.exe                   7532 Console                    1    124,008 K
+Notepad.exe                   1644 Console                    1     17,920 K
+ERROR: The process "1684" not found.
+taskkill /PID 7532 /F 
+SUCCESS: The process with PID 7532 has been terminated.
+===== #09 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+===== #10 ===== 
+11
+===== #11 ===== 
+Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All): Overwrite C:\dojo\backup\app.log? (Yes/No/All):         1 file(s) copied.
+ Volume in drive C has no label.
+ Volume Serial Number is 820B-5EDB
+
+ Directory of C:\dojo\logs
+
+11/29/2026  09:20 PM             1,071 app.log
+               1 File(s)          1,071 bytes
+
+ Directory of C:\dojo\backup
+
+11/29/2026  09:20 PM             1,071 app.log
+               1 File(s)          1,071 bytes
+               0 Dir(s)  32,745,824,256 bytes free
+===== #12 ===== 
+File Not Found
+===== #13 ===== 
+gateway OK 
+===== #14 ===== 
+1:INFO user1 login ok 
+10:INFO user10 login ok 
+11:INFO user11 login ok 
+12:INFO user12 login ok 
+13:INFO user13 login ok 
+14:INFO user14 login ok 
+15:INFO user15 login ok 
+16:INFO user16 login ok 
+17:INFO user17 login ok 
+18:INFO user18 login ok 
+19:INFO user19 login ok 
+31:ERROR disk quota exceeded for user1 
+38:WARN slow response for user1 
+===== #15 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== #16 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+dwm.exe                       1028 Console                    1     82,156 K
+Memory Compression            2116 Services                   0    148,404 K
+MsMpEng.exe                   3404 Services                   0    233,432 K
+svchost.exe                   4680 Services                   0    138,300 K
+explorer.exe                  1872 Console                    1    241,180 K
+SearchHost.exe                6736 Console                    1    125,316 K
+StartMenuExperienceHost.e     6800 Console                    1    144,476 K
+RuntimeBroker.exe             6880 Console                    1     58,888 K
+msedgewebview2.exe            1456 Console                    1    125,096 K
+msedgewebview2.exe            7720 Console                    1    111,812 K
+TextInputHost.exe             7116 Console                    1    119,484 K
+OneDrive.exe                   832 Console                    1     79,320 K
+ShellExperienceHost.exe       4628 Console                    1     67,560 K
+backgroundTaskHost.exe        7972 Console                    1     62,636 K
+===== #17 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+WARN slow response for user1 
+WARN slow response for user2 
+WARN slow response for user3 
+WARN slow response for user4 
+===== #18 ===== 
+ERROR: 7
+WARN: 4
+INFO: 30
+===== #19 ===== 
+127.0.0.1 UP 
+192.168.140.2 UP 
+10.255.255.1 DOWN
+===== #20 ===== 
+Folder PATH listing
+Volume serial number is 820B-5EDB
+C:\DOJO
+|   clean.log
+|   errors.txt
+|   notes.txt
+|   procs.txt
+|   scores.txt
+|   summary.txt
+|   
++---backup
+|       app.log
+|       
+\---logs
+    |   app.log
+    |   
+    \---old

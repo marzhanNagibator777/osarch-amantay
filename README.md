@@ -14,17 +14,19 @@
 | **Lab 00** | Inventory your own machine | W1 | [`labs/lab-00-inventory/`](labs/lab-00-inventory/) | Completed |
 | **Lab 01** | Your first virtual machine | W2 | [`labs/lab01-first-vm/`](labs/lab01-first-vm/) | Completed |
 | **Lab 02** | A Windows guest, and a network between them | W3 | [`labs/lab02-windows-vm/`](labs/lab02-windows-vm/) | Completed |
-| **Lab 03** | Teardown, and the same machine from the command line | W4 | [`labs/lab03-teardown/`](./labs/lab03-teardown/)| Completed |
-| **Lab 04** | Partition, mirror, fail, recover | W5 | [labs/lab04-storage/](./labs/lab04-storage/) | Completed |
-| **Lab 05** | Encoding forensics | W6 | `labs/lab05-encoding/` | Completed |
-| **Lab 06** | Live processes and memory pressure | W7 | `labs/lab06-processes/` | Completed |
-| **Lab 07** | CLI dojo | W9 | `labs/lab07-cli-dojo/` | Completed |
-| **Lab 08** | Bandit 0–12, and your first bash script | W10 | `labs/lab08-bandit/` | Completed |
-| **Lab 09** | The help-system scavenger hunt | W12 | `labs/lab09-powershell-help/` | Planned |
-| **Lab 10** | The fleet report | W13 | `labs/lab10-pipeline/` | Planned |
-| **Lab 11** | One tool, two shells | W14 | `labs/lab11-two-shells/` | Planned |
-| **Lab 12** | Onboarding, twice | W15 | `labs/lab12-identity/` | Planned |
-| **Presentation** | Tool of the Week (Live 5-Minute Demo) | — | `tools/` | Planned |
+| **Lab 03** | Teardown, and the same machine from the command line | W4 | [`labs/lab03-teardown/`](./labs/lab03-teardown/) | Completed |
+| **Lab 04** | Partition, mirror, fail, recover | W5 | [`labs/lab04-storage/`](./labs/lab04-storage/) | Completed |
+| **Lab 05** | Encoding forensics | W6 | [`labs/lab05-encoding/`](labs/lab05-encoding/) | Completed |
+| **Lab 06** | Live processes and memory pressure | W7 | [`labs/lab06-processes/`](labs/lab06-processes/) | Completed |
+| **Lab 07** | CLI dojo | W9 | [`labs/lab07-cli-dojo/`](labs/lab07-cli-dojo/) | Completed |
+| **Lab 08** | Bandit 0–12, and your first bash script | W10 | [`labs/lab08-bandit/`](labs/lab08-bandit/) | Completed |
+| **Lab 09** | The help-system scavenger hunt | W12 | [`labs/lab09-powershell-help/`](labs/lab09-powershell-help/) | Planned |
+| **Lab 10** | The fleet report | W13 | [`labs/lab10-pipeline/`](labs/lab10-pipeline/) | Planned |
+| **Lab 11** | One tool, two shells | W14 | [`labs/lab11-two-shells/`](labs/lab11-two-shells/) | Planned |
+| **Lab 12** | Onboarding, twice | W15 | [`labs/lab12-identity/`](labs/lab12-identity/) | Planned |
+| **Presentation** | Tool of the Week (Live 5-Minute Demo) | – | [`tools/`](tools/) | Completed |
+
+---
 
 ---
 

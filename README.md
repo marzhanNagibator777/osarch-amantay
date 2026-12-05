@@ -18,7 +18,7 @@
 | **Lab 04** | Partition, mirror, fail, recover | W5 | [labs/lab04-storage/](./labs/lab04-storage/) | Completed |
 | **Lab 05** | Encoding forensics | W6 | `labs/lab05-encoding/` | Completed |
 | **Lab 06** | Live processes and memory pressure | W7 | `labs/lab06-processes/` | Completed |
-| **Lab 07** | CLI dojo | W9 | `labs/lab07-cli-dojo/` | Planned |
+| **Lab 07** | CLI dojo | W9 | `labs/lab07-cli-dojo/` | Completed |
 | **Lab 08** | Bandit 0–12, and your first bash script | W10 | `labs/lab08-bandit/` | Completed |
 | **Lab 09** | The help-system scavenger hunt | W12 | `labs/lab09-powershell-help/` | Planned |
 | **Lab 10** | The fleet report | W13 | `labs/lab10-pipeline/` | Planned |

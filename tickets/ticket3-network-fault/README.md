@@ -19,7 +19,8 @@ The request bundles two separate problems ("cannot open the shared folder" and "
 * [transcript-linux.md](transcript-linux.md) — four-column CLI diagnostic transcript for the Linux VM, including dead ends (`Permission denied` without `sudo` and the `dhcp6_overrides` Netplan error).
 * [transcript-windows.md](transcript-windows.md) — four-column CLI diagnostic transcript for the Windows VM confirming IP, routing, DNS, proxy, `hosts`, firewall, and SMB client status.
 * [explanation.md](explanation.md) — three-sentence non-technical explanation written for Madina.
-* `evidence/` — screenshots from the Linux VM showing the initial failure and the verified permanent fix after `sudo netplan apply`.
+* [evidence/01-linux-dns-error.png](evidence/01-linux-dns-error.png) — Linux VM initial state: IP and routing work (`ping 8.8.8.8` succeeds), while `ping google.com` fails with `Temporary failure in name resolution`.
+* [evidence/02-linux-dns-fixed.png](evidence/02-linux-dns-fixed.png) — Linux VM after updating `/etc/netplan/00-installer-config.yaml` and running `sudo netplan apply`: `resolvectl status` shows `8.8.8.8 1.1.1.1` and `ping google.com` succeeds with 0% packet loss.
 
 ## 5. What I would do differently
 Before editing Netplan, I would read the entire YAML configuration first (including `dhcp6: true`) so I would include `dhcp6-overrides` on the first attempt instead of hitting the validation error, and on the Windows VM I would ask for the exact UNC path and test `net view \\<server>` directly to verify share permissions.

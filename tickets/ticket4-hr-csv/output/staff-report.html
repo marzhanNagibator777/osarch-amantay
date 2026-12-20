@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8' />
+  <title>HR Staff Report</title>
+  <style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 24px; color: #222; }
+  h1 { color: #1a3a5c; border-bottom: 2px solid #1a3a5c; padding-bottom: 6px; }
+  h2 { color: #2c5282; margin-top: 28px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 8px; font-size: 13px; }
+  th, td { border: 1px solid #cbd5e0; padding: 6px 10px; text-align: left; }
+  th { background: #edf2f7; }
+  tr:nth-child(even) { background: #f7fafc; }
+  .summary { display: flex; gap: 16px; margin: 16px 0; }
+  .card { background: #edf2f7; border-left: 4px solid #2c5282; padding: 10px 16px; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <h1>HR Staff Report</h1>
+  <p>Generated: 2026-12-20 18:35 | Source: staff-raw.csv</p>
+  <div class='summary'>
+  <div class='card'><strong>Rows In:</strong> 25</div>
+  <div class='card'><strong>Duplicates Removed:</strong> 2</div>
+  <div class='card'><strong>Rows Flagged:</strong> 3</div>
+  <div class='card'><strong>Rows OK:</strong> 20</div>
+</div>
+<p>Check: 25 = 20 + 3 + 2</p>
+  <h2>Department: Finance (5)</h2>
+<table> <colgroup><col/><col/><col/><col/><col/><col/><col/></colgroup> <tr><th>EmployeeId</th><th>FullName</th><th>Department</th><th>Email</th><th>HireDate</th><th>Status</th><th>Issue</th></tr> <tr><td>E1006</td><td>Askar Omarov</td><td>Finance</td><td>a.omarov@innotech.kz</td><td>2020-02-03</td><td>OK</td><td></td></tr> <tr><td>E1023</td><td>Dinara Yessenova</td><td>Finance</td><td>d.yessenova@innotech.kz</td><td>2019-04-01</td><td>OK</td><td></td></tr> <tr><td>E1007</td><td>Gulnara Zhaksylykova</td><td>Finance</td><td>g.zhaksylykova@innotech.kz</td><td>2018-08-20</td><td>OK</td><td></td></tr> <tr><td>E1005</td><td>Madina Serikkyzy</td><td>Finance</td><td>m.serikkyzy@innotech.kz</td><td>2019-11-11</td><td>OK</td><td></td></tr> <tr><td>E1018</td><td>Olzhas Baimukhanov</td><td>Finance</td><td>o.baimukhanov@innotech.kz</td><td>2023-02-30</td><td>FLAGGED</td><td>invalid/ambiguous HireDate: 2023-02-30</td></tr> </table>
+<h2>Department: HR (3)</h2>
+<table> <colgroup><col/><col/><col/><col/><col/><col/><col/></colgroup> <tr><th>EmployeeId</th><th>FullName</th><th>Department</th><th>Email</th><th>HireDate</th><th>Status</th><th>Issue</th></tr> <tr><td>E1009</td><td>Aigerim Tulegenova</td><td>HR</td><td>a.tulegenova@innotech.kz</td><td>2021-07-01</td><td>OK</td><td></td></tr> <tr><td>E1019</td><td>Assel Nurpeisova</td><td>HR</td><td>a.nurpeisova@innotech.kz</td><td>2024-09-02</td><td>OK</td><td></td></tr> <tr><td>E1008</td><td>Nurlan Bekov</td><td>HR</td><td>n.bekov@innotech.kz</td><td>2022-10-10</td><td>OK</td><td></td></tr> </table>
+<h2>Department: IT (6)</h2>
+<table> <colgroup><col/><col/><col/><col/><col/><col/><col/></colgroup> <tr><th>EmployeeId</th><th>FullName</th><th>Department</th><th>Email</th><th>HireDate</th><th>Status</th><th>Issue</th></tr> <tr><td>E1001</td><td>Aruzhan Nurlanova</td><td>IT</td><td>a.nurlanova@innotech.kz</td><td>2021-09-01</td><td>OK</td><td></td></tr> <tr><td>E1003</td><td>Dana Abenova</td><td>IT</td><td>d.abenova@innotech.kz</td><td>2020-03-15</td><td>OK</td><td></td></tr> <tr><td>E1002</td><td>Timur Sadykov</td><td>IT</td><td>t.sadykov@innotech.kz</td><td>2022-01-17</td><td>OK</td><td></td></tr> <tr><td>E1004</td><td>Yerlan Kassymov</td><td>IT</td><td>y.kassymov@innotech.kz</td><td>2023-06-05</td><td>OK</td><td></td></tr> <tr><td>E1020</td><td>Yerzhan Abdrakhmanov</td><td>IT</td><td>y.abdrakhmanov@innotech.kz</td><td>2019-11-22</td><td>OK</td><td></td></tr> <tr><td>E1015</td><td>Zarina Kenzhebekova</td><td>IT</td><td>z.kenzhebekova@innotech.kz</td><td>2024-02-19</td><td>OK</td><td></td></tr> </table>
+<h2>Department: Logistics (3)</h2>
+<table> <colgroup><col/><col/><col/><col/><col/><col/><col/></colgroup> <tr><th>EmployeeId</th><th>FullName</th><th>Department</th><th>Email</th><th>HireDate</th><th>Status</th><th>Issue</th></tr> <tr><td>E1014</td><td>Bauyrzhan Tokayev</td><td>Logistics</td><td>b.tokayev@innotech.kz</td><td>2023-01-09</td><td>OK</td><td></td></tr> <tr><td>E1013</td><td>Saule Akhmetova</td><td>Logistics</td><td>s.akhmetova@innotech.kz</td><td>2017-05-22</td><td>OK</td><td></td></tr> <tr><td>E1021</td><td>Togzhan Sarsenbayeva</td><td>Logistics</td><td>t.sarsenbayeva@innotech.kz</td><td>2020-06-30</td><td>OK</td><td></td></tr> </table>
+<h2>Department: Sales (5)</h2>
+<table> <colgroup><col/><col/><col/><col/><col/><col/><col/></colgroup> <tr><th>EmployeeId</th><th>FullName</th><th>Department</th><th>Email</th><th>HireDate</th><th>Status</th><th>Issue</th></tr> <tr><td></td><td>Arman Dzhaksybekov</td><td>Sales</td><td>a.dzhaksybekov@innotech.kz</td><td>2022-07-01</td><td>OK</td><td></td></tr> <tr><td>E1010</td><td>Daniyar Mukhametov</td><td>Sales</td><td>d.mukhametov@innotech.kz</td><td>2021-04-12</td><td>OK</td><td></td></tr> <tr><td>E1011</td><td>Kamila Ismailova</td><td>Sales</td><td>k.ismailova@innotech.kz</td><td>03/04/2023</td><td>FLAGGED</td><td>invalid/ambiguous HireDate: 03/04/2023</td></tr> <tr><td>E1022</td><td>Marat Iskakov</td><td>Sales</td><td>m.iskakov@innotech.kz</td><td>2025-01-13</td><td>OK</td><td></td></tr> <tr><td>E1012</td><td>Ruslan Zhumabayev</td><td>Sales</td><td>r.zhumabayev@innotech.kz</td><td>2020-12-01</td><td>OK</td><td></td></tr> </table>
+<h2>Department: Unassigned (1)</h2>
+<table> <colgroup><col/><col/><col/><col/><col/><col/><col/></colgroup> <tr><th>EmployeeId</th><th>FullName</th><th>Department</th><th>Email</th><th>HireDate</th><th>Status</th><th>Issue</th></tr> <tr><td>E1017</td><td>Leila Suleimenova</td><td>Unassigned</td><td>l.suleimenova@innotech.kz</td><td>2021-03-15</td><td>FLAGGED</td><td>missing Department</td></tr> </table>
+  <h2>Flagged Rows — 3</h2>
+  <table> <colgroup><col/><col/><col/><col/><col/><col/><col/></colgroup> <tr><th>EmployeeId</th><th>FullName</th><th>Department</th><th>Email</th><th>HireDate</th><th>Status</th><th>Issue</th></tr> <tr><td>E1011</td><td>Kamila Ismailova</td><td>Sales</td><td>k.ismailova@innotech.kz</td><td>03/04/2023</td><td>FLAGGED</td><td>invalid/ambiguous HireDate: 03/04/2023</td></tr> <tr><td>E1017</td><td>Leila Suleimenova</td><td>Unassigned</td><td>l.suleimenova@innotech.kz</td><td>2021-03-15</td><td>FLAGGED</td><td>missing Department</td></tr> <tr><td>E1018</td><td>Olzhas Baimukhanov</td><td>Finance</td><td>o.baimukhanov@innotech.kz</td><td>2023-02-30</td><td>FLAGGED</td><td>invalid/ambiguous HireDate: 2023-02-30</td></tr> </table>
+</body>
+</html>

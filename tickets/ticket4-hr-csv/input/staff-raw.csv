@@ -1,0 +1,26 @@
+EmployeeId,FullName,Department,Email,Hostname,HireDate
+E1001,Aruzhan Nurlanova,IT,a.nurlanova@innotech.kz,shaitan-mashina,2021-09-01
+E1002,Timur Sadykov,it,t.sadykov@innotech.kz,ALM-IT-02,2022-01-17
+E1003,Dana Abenova,I.T.,d.abenova@innotech.kz,ALM-IT-03,15.03.2020
+E1004,Yerlan Kassymov,Information Technology,y.kassymov@innotech.kz,ALM-IT-04,2023-06-05
+E1005,Madina Serikkyzy,Finance,m.serikkyzy@innotech.kz,ALM-FIN-01,2019-11-11
+E1006,Askar Omarov, finance ,a.omarov@innotech.kz,ALM-FIN-02,2020-02-03
+E1007,Gulnara Zhaksylykova,FIN,g.zhaksylykova@innotech.kz,ALM-FIN-03,2018-08-20
+E1007,Gulnara Zhaksylykova,FIN,g.zhaksylykova@innotech.kz,ALM-FIN-03,2018-08-20
+E1008,Nurlan Bekov,HR,n.bekov@innotech.kz,ALM-HR-01,2022-10-10
+E1009,Aigerim Tulegenova,Human Resources,A.Tulegenova@INNOTECH.KZ,ALM-HR-02,01.07.2021
+E1010,Daniyar Mukhametov,Sales,d.mukhametov@innotech.kz,ALM-SAL-01,2021-04-12
+E1011,Kamila Ismailova,sales ,k.ismailova@innotech.kz,ALM-SAL-02,03/04/2023
+E1012,Ruslan Zhumabayev,Sales,r.zhumabayev@innotech.kz,ALM-SAL-03,2020-12-01
+E1013,Saule Akhmetova,Logistics,s.akhmetova@innotech.kz,ALM-LOG-01,2017-05-22
+E1014,Bauyrzhan Tokayev,Logistics,b.tokayev@innotech.kz,,2023-01-09
+E1015,Zarina Kenzhebekova,IT,z.kenzhebekova@innotech.kz,ALM-IT-05,2024-02-19
+E1015,zarina kenzhebekova ,IT,z.kenzhebekova@innotech.kz,ALM-IT-05,2024-02-19
+,Arman Dzhaksybekov,Sales,a.dzhaksybekov@innotech.kz,ALM-SAL-04,2022-07-01
+E1017,Leila Suleimenova,,l.suleimenova@innotech.kz,ALM-FIN-04,2021-03-15
+E1018,Olzhas Baimukhanov,Finance,o.baimukhanov@innotech.kz,ALM-FIN-05,2023-02-30
+E1019,Assel Nurpeisova,HR,a.nurpeisova@innotech.kz,ALM-HR-03,2024-09-02
+E1020,Yerzhan Abdrakhmanov,IT,y.abdrakhmanov@innotech.kz,ALM-IT-06,22.11.2019
+E1021,Togzhan Sarsenbayeva,Logistics,t.sarsenbayeva@innotech.kz,ALM-LOG-02,2020-06-30
+E1022,Marat Iskakov,Sales,m.iskakov@innotech.kz,ALM-SAL-05,2025-01-13
+E1023,Dinara Yessenova,Finance,d.yessenova@innotech.kz,ALM-FIN-06,2019-04-01

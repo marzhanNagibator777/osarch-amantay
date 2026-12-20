@@ -1,0 +1,73 @@
+
+Имя
+    C:\Users\Админ\osarch-amantay\tickets\ticket4-hr-csv\Build-StaffReport.ps1
+    
+Краткий обзор
+    Cleans the HR staff export and builds a report by department.
+    
+    
+СИНТАКСИС
+    C:\Users\Админ\osarch-amantay\tickets\ticket4-hr-csv\Build-StaffReport.ps1 [-InputPath] <String> [-OutputDir] <String> [<CommonParameters>]
+    
+    
+ОПИСАНИЕ
+    Imports a raw HR CSV file, trims whitespace, normalises email casing,
+    department names, and unambiguous dates (yyyy-MM-dd and dd.MM.yyyy),
+    removes duplicate records by normalised email (falling back to EmployeeId
+    when available), flags unrepairable rows instead of dropping them silently,
+    and exports both a clean CSV and a grouped HTML report.
+    
+
+ПАРАМЕТРЫ
+    -InputPath <String>
+        Path to the source HR CSV file.
+        
+        Обязательно?                    true
+        Позиция?                    1
+        Значение по умолчанию                
+        Принимать входные данные конвейера?       false
+        Псевдонимы                      
+        Принимать подстановочные знаки?  false
+        
+    -OutputDir <String>
+        Directory where staff-clean.csv and staff-report.html will be written.
+        
+        Обязательно?                    true
+        Позиция?                    2
+        Значение по умолчанию                
+        Принимать входные данные конвейера?       false
+        Псевдонимы                      
+        Принимать подстановочные знаки?  false
+        
+    <CommonParameters>
+        Этот командлет поддерживает общие параметры: Verbose, Debug,
+        ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+        OutBuffer, PipelineVariable и OutVariable. Дополнительные сведения см. в разделе
+        about_CommonParameters (https://go.microsoft.com/fwlink/?LinkID=113216). 
+    
+ВХОДНЫЕ ДАННЫЕ
+    
+ВЫХОДНЫЕ ДАННЫЕ
+    
+    -------------------------- ПРИМЕР 1 --------------------------
+    
+    PS > .\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output
+    
+    
+    
+    
+    
+    
+    -------------------------- ПРИМЕР 2 --------------------------
+    
+    PS > Get-Help .\Build-StaffReport.ps1 -Full
+    
+    Requires -Version 7.0
+    
+    
+    
+    
+    
+СВЯЗАННЫЕ ССЫЛКИ
+
+

@@ -1,0 +1,21 @@
+Hostname,OS,MemoryGB,FreeDiskGB,UptimeDays,LastUser,ReportedAt
+ALM-IT-02,Windows 11 Pro 23H2,16,112.4,3.2,t.sadykov,2026-12-13 23:00
+ALM-IT-03,Windows 11 Pro 23H2,16,48.9,12.7,d.abenova,2026-12-13 23:00
+ALM-IT-04,Ubuntu 24.04 LTS,32,201.0,41.0,y.kassymov,2026-12-13 23:00
+ALM-IT-05,Windows 11 Pro 24H2,16,7.8,1.1,z.kenzhebekova,2026-12-13 23:00
+ALM-IT-06,Windows 10 Pro 22H2,8,21.5,64.3,y.abdrakhmanov,2026-12-13 23:00
+ALM-FIN-01,Windows 11 Pro 23H2,8,35.0,5.0,m.serikkyzy,2026-12-13 23:00
+ALM-FIN-02,Windows 10 Pro 22H2,8,3.1,88.9,a.omarov,2026-12-13 23:00
+ALM-FIN-03,Windows 11 Pro 23H2,16,96.2,2.4,g.zhaksylykova,2026-12-13 23:00
+ALM-FIN-04,Windows 11 Pro 24H2,16,140.7,0.6,l.suleimenova,2026-12-13 23:00
+ALM-FIN-06,Windows 11 Pro 24H2,16,77.3,9.9,d.yessenova,2026-12-13 23:00
+ALM-HR-01,Windows 11 Pro 23H2,8,60.1,15.2,n.bekov,2026-12-13 23:00
+ALM-HR-02,Windows 10 Pro 22H2,4,11.9,120.4,a.tulegenova,2026-12-13 23:00
+ALM-SAL-01,Windows 11 Pro 23H2,16,88.0,4.0,d.mukhametov,2026-12-13 23:00
+ALM-SAL-02,Windows 11 Pro 23H2,8,52.6,7.3,k.ismailova,2026-12-13 23:00
+ALM-SAL-03,Windows 11 Pro 24H2,16,130.2,1.9,r.zhumabayev,2026-12-13 23:00
+ALM-SAL-05,Windows 11 Pro 24H2,16,199.9,0.2,m.iskakov,2026-12-13 23:00
+ALM-LOG-01,Windows 10 Pro 22H2,8,18.4,33.0,s.akhmetova,2026-12-13 23:00
+ALM-LOG-02,Windows 11 Pro 23H2,8,64.0,6.6,t.sarsenbayeva,2026-12-13 23:00
+ALM-OLD-07,Windows 7 Professional,4,2.2,402.5,admin,2026-12-13 23:00
+ALM-MTG-01,Windows 11 Pro 23H2,8,90.0,11.0,meeting,2026-12-13 23:00

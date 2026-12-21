@@ -1,0 +1,24 @@
+PowerShell 7.7.1
+PS C:\Windows\System32> cd $HOME\Downloads
+PS C:\Users\Asus\Downloads> hostname
+KOMPUTER
+PS C:\Users\Asus\Downloads> $PSVersionTable.PSVersion
+
+Major  Minor  Patch  PreReleaseLabel BuildLabel
+-----  -----  -----  --------------- ----------
+7      7      1
+
+PS C:\Users\Asus\Downloads> ls .\staff-raw.csv, .\Build-StaffReport.ps1
+
+    Directory: C:\Users\Asus\Downloads
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          18.12.2026    14:46           4519 staff-raw.csv
+-a---          18.12.2026    14:52           7635 Build-StaffReport.ps1
+
+PS C:\Users\Asus\Downloads> pwsh -NoProfile -ExecutionPolicy Bypass -File .\Build-StaffReport.ps1 -InputPath .\staff-raw.csv -OutputDir .\output
+Rows in: 47 | duplicates removed: 5 | flagged: 4 | OK: 38
+Note: 2 date(s) with a slash were read as month/day/year (M/d/yyyy).
+Written: .\output\staff-clean.csv
+Written: .\output\staff-report.html

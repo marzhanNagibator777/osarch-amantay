@@ -1,26 +1,48 @@
-EmployeeId,FullName,Department,Email,Hostname,HireDate
-E1001,Aruzhan Nurlanova,IT,a.nurlanova@innotech.kz,shaitan-mashina,2021-09-01
-E1002,Timur Sadykov,it,t.sadykov@innotech.kz,ALM-IT-02,2022-01-17
-E1003,Dana Abenova,I.T.,d.abenova@innotech.kz,ALM-IT-03,15.03.2020
-E1004,Yerlan Kassymov,Information Technology,y.kassymov@innotech.kz,ALM-IT-04,2023-06-05
-E1005,Madina Serikkyzy,Finance,m.serikkyzy@innotech.kz,ALM-FIN-01,2019-11-11
-E1006,Askar Omarov, finance ,a.omarov@innotech.kz,ALM-FIN-02,2020-02-03
-E1007,Gulnara Zhaksylykova,FIN,g.zhaksylykova@innotech.kz,ALM-FIN-03,2018-08-20
-E1007,Gulnara Zhaksylykova,FIN,g.zhaksylykova@innotech.kz,ALM-FIN-03,2018-08-20
-E1008,Nurlan Bekov,HR,n.bekov@innotech.kz,ALM-HR-01,2022-10-10
-E1009,Aigerim Tulegenova,Human Resources,A.Tulegenova@INNOTECH.KZ,ALM-HR-02,01.07.2021
-E1010,Daniyar Mukhametov,Sales,d.mukhametov@innotech.kz,ALM-SAL-01,2021-04-12
-E1011,Kamila Ismailova,sales ,k.ismailova@innotech.kz,ALM-SAL-02,03/04/2023
-E1012,Ruslan Zhumabayev,Sales,r.zhumabayev@innotech.kz,ALM-SAL-03,2020-12-01
-E1013,Saule Akhmetova,Logistics,s.akhmetova@innotech.kz,ALM-LOG-01,2017-05-22
-E1014,Bauyrzhan Tokayev,Logistics,b.tokayev@innotech.kz,,2023-01-09
-E1015,Zarina Kenzhebekova,IT,z.kenzhebekova@innotech.kz,ALM-IT-05,2024-02-19
-E1015,zarina kenzhebekova ,IT,z.kenzhebekova@innotech.kz,ALM-IT-05,2024-02-19
-,Arman Dzhaksybekov,Sales,a.dzhaksybekov@innotech.kz,ALM-SAL-04,2022-07-01
-E1017,Leila Suleimenova,,l.suleimenova@innotech.kz,ALM-FIN-04,2021-03-15
-E1018,Olzhas Baimukhanov,Finance,o.baimukhanov@innotech.kz,ALM-FIN-05,2023-02-30
-E1019,Assel Nurpeisova,HR,a.nurpeisova@innotech.kz,ALM-HR-03,2024-09-02
-E1020,Yerzhan Abdrakhmanov,IT,y.abdrakhmanov@innotech.kz,ALM-IT-06,22.11.2019
-E1021,Togzhan Sarsenbayeva,Logistics,t.sarsenbayeva@innotech.kz,ALM-LOG-02,2020-06-30
-E1022,Marat Iskakov,Sales,m.iskakov@innotech.kz,ALM-SAL-05,2025-01-13
-E1023,Dinara Yessenova,Finance,d.yessenova@innotech.kz,ALM-FIN-06,2019-04-01
+EmployeeID,FullName,Email,Department,Position,HireDate,Salary
+1022,Виктор Ли,v.li@company.kz,Operations,Procurement Specialist,18.07.2022,460000
+1014,Бауыржан Омаров,b.omarov@company.kz,Operations,Logistics Coordinator,05.05.2020,430000
+1042,Тест Тестов,test@company.kz,Finance,Accountant,31.02.2023,400000
+1036,Томирис Ахмет,t.akhmet@company.kz,Sales,Sales Representative,8/19/2024,360000
+1004,Олжас Сейітов,o.seitov@company.kz, Information Technology,DevOps,2020-11-02,700000
+1035,Марат Исаев,m.issayev@company.kz,FIN,Tax Specialist,2018-01-29,510000
+1003,дана жұмабаева,d.zhumabayeva@company.kz,I.T.,QA Engineer,4/12/2022,480000
+1024,Даурен Шәкенов,d.shakenov@company.kz,Finance,Auditor,2/14/2021,530000
+1015,ӘСЕЛ ТӨЛЕУОВА,a.toleuova@company.kz,Ops,Warehouse Lead,2019-09-09,410000
+1039,Бекзат Ғазизов,,IT,Developer,2023-02-01,500000
+1010,Нұрсұлтан Ермеков,n.yermekov@company.kz,FIN,Chief Accountant,10.10.2017,720000
+1013,Елена Ким,e.kim@company.kz,Sales ,Sales Representative,2022-01-10,390000
+1002,  ЕРЛАН   ҚАСЫМОВ ,e.kassymov@company.kz,it,SysAdmin,01.09.2019,520000
+1037,Ғалым Нұрбеков,g.nurbekov@company.kz,Operations,Shift Supervisor,2016-05-23,490000
+1001,Айгерим Нурланова,a.nurlanova@company.kz,IT,Developer,2021-03-15,650000
+1001,Айгерим Нурланова,A.Nurlanova@company.kz,IT,Developer,15.03.2021,650000
+1025,  Камила Рахимова  ,k.rakhimova@company.kz,SALES,Sales Representative,2024-03-11,370000
+1011,Динара Сапарова,d.saparova@company.kz,Sales,Sales Manager,2021-08-23,500000
+1006,АЛИЯ БЕКОВА,a.bekova@company.kz,hr ,Recruiter,15.01.2023,380000
+1038,Светлана Ли,s.li@company.kz,Human Resources,Benefits Specialist,14.02.2021,410000
+1041,,n.a@company.kz,Sales,Sales Representative,2024-01-15,360000
+1023,Сауле Оспанова,s.ospanova@company.kz,I.T.,Security Analyst,2022-10-03,590000
+1021,мадина ахметжанова,m.akhmetzhanova@company.kz,HR,Training Coordinator,2021-05-17,390000
+1027,Ольга Ковалева,o.kovaleva@company.kz,Human Resources,HR Generalist,2017-08-21,420000
+1031,Индира Мусина,i.mussina@company.kz,Sales,Key Account Manager,2020-04-14,550000
+1033,ләззат сәрсенова,l.sarsenova@company.kz,hr,Payroll Officer,2022-09-05,400000
+1012,  Арман  Жаксылыков,a.zhaksylykov@company.kz,SALES,Account Executive,7/14/2023,420000
+1011,Динара Сапарова,d.saparova@company.kz,Sales,Sales Manager,2021-08-23,500000
+1028,Нұрлан Бекжанов,n.bekzhanov@company.kz,ops,Driver,6/6/2023,300000
+1032,Павел Новиков,p.novikov@company.kz,Operations,Facility Manager,11/11/2021,450000
+1009,сергей петров,s.petrov@company.kz,finance,Financial Analyst,2019-02-28,560000
+1008,Гүлнар Әбілова,g.abilova@company.kz,Finance,Accountant,3/3/2020,470000
+1033,Ләззат Сәрсенова,l.sarsenova@company.kz ,HR,Payroll Officer,05.09.2022,400000
+1026,Айдос Темірхан,a.temirkhan@company.kz,Information Technology,Backend Developer,01.12.2020,660000
+1030,Ерболат Құдайберген,y.kudaibergen@company.kz,IT,Network Engineer,25.03.2019,570000
+1020,Қайрат Үсенов,k.ussenov@company.kz,Sales,Regional Manager,9/30/2016,640000
+1029,ЖАНСАЯ ӨМІРЗАҚ,zh.omirzak@company.kz,Finance,Treasury Analyst,2023-11-20,480000
+1005,Мария Иванова,m.ivanova@company.kz,HR,HR Manager,2018-06-01,450000
+1019,Анна Смирнова,a.smirnova@company.kz,Finance,Payroll Specialist,2020-12-15,440000
+1017,Жанна Ғабитова,zh.gabitova@company.kz,IT,Data Engineer,2023-04-01,620000
+1018,Ілияс Нұрпейіс,i.nurpeiis@company.kz,it ,Support Engineer,20.02.2024,350000
+1016,Руслан Мухамедов,r.mukhamedov@company.kz,operations,Operations Manager,12/1/2018,680000
+1034,Арайлым Жақсыбек,a.zhaksybek@company.kz,it,Frontend Developer,03.06.2024,540000
+1020,ҚАЙРАТ ҮСЕНОВ,K.USSENOV@COMPANY.KZ,sales,Regional Manager,2016-09-30,640000
+1040,Карина Ли,k.li@company.kz,,Analyst,2022-05-05,450000
+1005,мария иванова, m.ivanova@company.kz ,Human Resources,HR Manager,2018-06-01,450000
+1007,Тимур Ахметов,t.akhmetov@company.kz,Human Resources,HR Specialist,2022-07-19,400000

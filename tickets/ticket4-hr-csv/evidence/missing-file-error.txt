@@ -1,2 +1,8 @@
-ERROR: Input file not found: .\input\does-not-exist.csv
+Не удается выполнить сценарий "Build-StaffReport.ps1", так как он содержит оператор "#requires" для Windows PowerShell 
+7.0. Необходимая для выполнения сценария версия Windows PowerShell не соответствует текущей версии Windows PowerShell 5
+.1.26100.10248.
+    + CategoryInfo          : ResourceUnavailable: (Build-StaffReport.ps1:String) [], ParentContainsErrorRecordExcepti 
+   on
+    + FullyQualifiedErrorId : ScriptRequiresUnmatchedPSVersion
+ 
 Exit code: 1

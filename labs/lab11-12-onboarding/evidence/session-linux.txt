@@ -1,0 +1,81 @@
+Script started on 2026-12-27 16:36:59+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh[27m./scripts/tool.sh
+[?2004l=== Admin Tool Menu ===
+1) disk    - Show disk usage
+2) users   - Who is logged on
+3) check   - Show one account and its groups
+4) newuser - Onboard a new employee
+q) quit
+Select entry: 1
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           319M  1.3M  318M   1% /run
+/dev/sda2        20G  5.5G   14G  30% /
+tmpfs           798M     0  798M   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           798M     0  798M   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           160M  8.0K  160M   1% /run/user/1000
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh disk[27m./scripts/tool.sh disk
+[?2004lFilesystem      Size  Used Avail Use% Mounted on
+tmpfs           319M  1.3M  318M   1% /run
+/dev/sda2        20G  5.5G   14G  30% /
+tmpfs           798M     0  798M   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           798M     0  798M   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           160M  8.0K  160M   1% /run/user/1000
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh users[27m./scripts/tool.sh users
+[?2004l[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh check "$USER"[27m./scripts/tool.sh check "$USER"
+[?2004luid=1000(marzhan) gid=1000(marzhan) groups=1000(marzhan),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),101(lxd)
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh -h[27m./scripts/tool.sh -h
+[?2004lUsage:
+  ./tool.sh disk
+  ./tool.sh users
+  ./tool.sh check <user>
+  sudo ./tool.sh newuser <user>
+  ./tool.sh -h
+  ./tool.sh            (interactive menu)
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh dsk; echo "exit $?"[27m./scripts/tool.sh dsk; echo "exit $?"
+[?2004ltool.sh: 'dsk' is not an entry. Use disk, users, check or newuser.
+Usage:
+  ./tool.sh disk
+  ./tool.sh users
+  ./tool.sh check <user>
+  sudo ./tool.sh newuser <user>
+  ./tool.sh -h
+  ./tool.sh            (interactive menu)
+exit 2
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh check; echo "exit $?"[27m./scripts/tool.sh check; echo "exit $?"
+[?2004ltool.sh: give a user name, for example: tool.sh check dabenova
+exit 2
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh check 1x; echo "exit $?"[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C./scripts/tool.sh check 1x; echo "exit $?"
+[?2004ltool.sh: user name must be 3-16 lowercase letters or digits, got '1x'
+exit 2
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh check dabenova[27m./scripts/tool.sh check dabenova
+[?2004lid: 'dabenova': no such user
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7msudo ./scripts/tool.sh newuser dabenova[27msudo ./scripts/tool.sh newuser dabenova
+[?2004l[sudo: authenticate] Password: ********        
+sudo: Authentication failed, try again.
+[sudo: authenticate] Password: ********        
+sudo: Authentication failed, try again.
+[sudo: authenticate] Password: *************             
+sudo: maximum 3 incorrect authentication attempts
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [K]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7msudo ./scripts/tool.sh newuser dabenova[27msudo ./scripts/tool.sh newuser dabenova
+[?2004l[sudo: authenticate] Password: ******      
+New password: 
+Retype new password: 
+passwd: password updated successfully
+tool.sh: onboarded 'dabenova' (groups: dabenova, staff; home 750; password change required at first login).
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh check dabenova[27m./scripts/tool.sh check dabenova
+[?2004luid=1001(dabenova) gid=1001(dabenova) groups=1001(dabenova),50(staff)
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7msudo ./scripts/tool.sh newuser dabenova; echo "exit $?"[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo ./scripts/tool.sh newuser dabenova; echo "exit $?"
+[?2004ltool.sh: account 'dabenova' already exists; nothing changed.
+exit 3
+[?2004h]0;marzhan@marzhan: ~/lab11-12-onboarding[01;32mmarzhan@marzhan[00m:[01;34m~/lab11-12-onboarding[00m$ [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-12-27 16:42:41+00:00 [COMMAND_EXIT_CODE="0"]

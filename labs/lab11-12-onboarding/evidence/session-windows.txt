@@ -1,0 +1,212 @@
+**********************
+Начало расшифровки PowerShell
+Время начала: 20261227212106
+Имя пользователя: SHAITAN-MASHINA\Админ
+Пользователь, от имени которого выполняется запуск: SHAITAN-MASHINA\Админ
+Имя конфигурации: 
+Компьютер: SHAITAN-MASHINA (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: C:\Program Files\WindowsApps\Microsoft.PowerShell_7.7.1.0_x64__8wekyb3d8bbwe\pwsh.exe
+Идентификатор процесса: 9560
+PSVersion: 7.7.1
+PSEdition: Core
+GitCommitId: 7.7.1
+OS: Microsoft Windows 10.0.26300
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Расшифровка начата, выходной файл — .\evidence\session-windows.txt
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> Get-Help .\scripts\tool.ps1 -Examples
+
+Имя
+    C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding\scripts\tool.ps1
+
+Краткий обзор
+    Small admin tool to inspect machine state and onboard a new employee.
+
+
+    -------------------------- ПРИМЕР 1 --------------------------
+
+    PS > .\tool.ps1 -Action Disk
+
+
+
+
+
+
+    -------------------------- ПРИМЕР 2 --------------------------
+
+    PS > .\tool.ps1 -Action Check -UserName dabenova
+
+
+
+
+
+
+    -------------------------- ПРИМЕР 3 --------------------------
+
+    PS > .\tool.ps1 -Action NewUser -UserName dabenova
+
+
+
+
+
+
+
+
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+=== Admin Tool Menu ===
+1) disk    - Show disk usage
+2) users   - Who is logged on
+3) check   - Show one account and its groups
+4) newuser - Onboard a new employee
+q) quit
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 226,29         10,56 FileSystem    C:\                                 …ntay\labs\lab11-12-onboarding
+Temp              226,29         10,56 FileSystem    C:\Users\Админ\AppData\Local\Temp\
+
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Disk
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 226,29         10,56 FileSystem    C:\                                 …ntay\labs\lab11-12-onboarding
+Temp              226,29         10,56 FileSystem    C:\Users\Админ\AppData\Local\Temp\
+
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Users
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> TerminatingError(): "Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла сценария или исполняемой программы.
+Проверьте правильность написания имени, а если включен путь, то проверьте правильность пути и повторите попытку."
+>> TerminatingError(): "Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла сценария или исполняемой программы.
+Проверьте правильность написания имени, а если включен путь, то проверьте правильность пути и повторите попытку."
+>> TerminatingError(): "Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла сценария или исполняемой программы.
+Проверьте правильность написания имени, а если включен путь, то проверьте правильность пути и повторите попытку."
+Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла сценария или исполняемой программы.
+Проверьте правильность написания имени, а если включен путь, то проверьте правильность пути и повторите попытку.
+quser: C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding\scripts\tool.ps1:64
+Line |
+  64 |      quser
+     |      ~~~~~
+     | Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла сценария или
+     | исполняемой программы. Проверьте правильность написания имени, а если включен путь, то проверьте правильность
+     | пути и повторите попытку.
+
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> CommandInvocation(Get-Command): "Get-Command"
+>> ParameterBinding(Get-Command): name="UseFuzzyMatching"; value="True"
+>> ParameterBinding(Get-Command): name="FuzzyMinimumDistance"; value="1"
+>> ParameterBinding(Get-Command): name="Name"; value="quser"
+>> CommandInvocation(Select-Object): "Select-Object"
+>> ParameterBinding(Select-Object): name="First"; value="5"
+>> ParameterBinding(Select-Object): name="Unique"; value="True"
+>> ParameterBinding(Select-Object): name="ExpandProperty"; value="Name"
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Check -UserName $env:USERNAME
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+tool.ps1: user name must be 3-16 lowercase letters or digits, got 'Админ'
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Disk
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 226,29         10,56 FileSystem    C:\                                 …ntay\labs\lab11-12-onboarding
+Temp              226,29         10,56 FileSystem    C:\Users\Админ\AppData\Local\Temp\
+
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Users
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> TerminatingError(): "Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла сценария или исполняемой программы.
+Проверьте правильность написания имени, а если включен путь, то проверьте правильность пути и повторите попытку."
+>> TerminatingError(): "Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла сценария или исполняемой программы.
+Проверьте правильность написания имени, а если включен путь, то проверьте правильность пути и повторите попытку."
+>> TerminatingError(): "Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла сценария или исполняемой программы.
+Проверьте правильность написания имени, а если включен путь, то проверьте правильность пути и повторите попытку."
+Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла сценария или исполняемой программы.
+Проверьте правильность написания имени, а если включен путь, то проверьте правильность пути и повторите попытку.
+quser: C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding\scripts\tool.ps1:64
+Line |
+  64 |      quser
+     |      ~~~~~
+     | Термин "quser" не распознается как имя, которое является именем для выполнения, функции, файла
+     | сценария или исполняемой программы. Проверьте правильность написания имени, а если включен путь,
+     | то проверьте правильность пути и повторите попытку.
+
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> CommandInvocation(Get-Command): "Get-Command"
+>> ParameterBinding(Get-Command): name="UseFuzzyMatching"; value="True"
+>> ParameterBinding(Get-Command): name="FuzzyMinimumDistance"; value="1"
+>> ParameterBinding(Get-Command): name="Name"; value="quser"
+>> CommandInvocation(Select-Object): "Select-Object"
+>> ParameterBinding(Select-Object): name="First"; value="5"
+>> ParameterBinding(Select-Object): name="Unique"; value="True"
+>> ParameterBinding(Select-Object): name="ExpandProperty"; value="Name"
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Check -UserName $env:USERNAME
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+tool.ps1: user name must be 3-16 lowercase letters or digits, got 'Админ'
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action -h
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+Usage:
+  .\tool.ps1 -Action Disk
+  .\tool.ps1 -Action Users
+  .\tool.ps1 -Action Check -UserName <user>
+  .\tool.ps1 -Action NewUser -UserName <user>
+  .\tool.ps1   (interactive menu)
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action dsk; "exit $LASTEXITCODE"
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+tool.ps1: 'dsk' is not an entry. Use Disk, Users, Check or NewUser.
+exit 2
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Check; "exit $LASTEXITCODE"
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+tool.ps1: give a user name, for example: .\tool.ps1 -Action Check -UserName dabenova
+exit 2
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Check -UserName 1x; "exit $LASTEXITCODE"
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+tool.ps1: user name must be 3-16 lowercase letters or digits, got '1x'
+exit 2
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Check -UserName dabenova
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+Не найдено имя пользователя.
+
+Для вызова дополнительной справки наберите NET HELPMSG 2221.
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action NewUser -UserName dabenova
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+Add-LocalGroupMember: Группа Users не найдена.
+Add-LocalGroupMember: Группа Users не найдена.
+tool.ps1: onboarded 'dabenova' (groups: Users, staff; password change required at first logon).
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action Check -UserName dabenova
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+Имя пользователя                       dabenova
+Полное имя                             dabenova
+Комментарий                            Onboarded via tool.ps1
+Комментарий пользователя
+Код страны или региона                 000 (Стандартный системный)
+Учетная запись активна                 Yes
+Учетная запись просрочена              Никогда
+
+Последний пароль задан                 27.12.2026 21:24:04
+Действие пароля завершается            Никогда
+Пароль допускает изменение             27.12.2026 21:24:04
+Требуется пароль                       No
+Пользователь может изменить пароль     Yes
+
+Разрешенные рабочие станции            Все
+Сценарий входа
+Конфигурация пользователя
+Основной каталог
+Последний вход                         Никогда
+
+Разрешенные часы входа                 Все
+
+Членство в локальных группах           *staff
+Членство в глобальных группах          *Отсутствует
+Команда выполнена успешно.
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> .\scripts\tool.ps1 -Action NewUser -UserName dabenova; "exit $LASTEXITCODE"
+ВНИМАНИЕ! Модуль Microsoft.PowerShell.LocalAccounts загружен в Windows PowerShell с использованием удаленного сеанса WinPSCompatSession; обратите внимание, что все входные и выходные данные команд из этого модуля будут представлять собой десериализованные объекты. Если вы хотите загрузить этот модуль в PowerShell, используйте синтаксис "Import-Module -SkipEditionCheck".
+tool.ps1: account 'dabenova' already exists; nothing changed.
+exit 3
+PS C:\Users\Админ\osarch-amantay\labs\lab11-12-onboarding> Stop-Transcript
+**********************
+Завершение расшифровки PowerShell
+Время окончания: 20261227212416
+**********************

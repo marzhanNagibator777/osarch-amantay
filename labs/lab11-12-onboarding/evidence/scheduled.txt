@@ -1,0 +1,77 @@
+=== Linux (cron) ===
+# Crontab entry used:
+* * * * * /home/marzhan/lab11-12-onboarding/scripts/tool.sh disk >> /home/marzhan/disk.log 2>&1
+
+# Log output (~/disk.log — 3 runs recorded):
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           319M  1.3M  318M   1% /run
+/dev/sda2        20G  5.5G   14G  30% /
+tmpfs           798M     0  798M   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           798M     0  798M   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           160M  8.0K  160M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           319M  1.3M  318M   1% /run
+/dev/sda2        20G  5.5G   14G  30% /
+tmpfs           798M     0  798M   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           798M     0  798M   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           160M  8.0K  160M   1% /run/user/1000
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           319M  1.3M  318M   1% /run
+/dev/sda2        20G  5.5G   14G  30% /
+tmpfs           798M     0  798M   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           798M     0  798M   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           160M  8.0K  160M   1% /run/user/1000
+
+# Crontab entry removed after verification:
+crontab -l | grep -v 'lab11-12-onboarding' | crontab -
+
+=== Windows (Scheduled Task: Lab11-Disk) ===
+PS C:\Windows\System32> Get-ScheduledTaskInfo Lab11-Disk
+
+LastRunTime        : 27.12.2026 22:05:51
+LastTaskResult     : 0
+NextRunTime        : 27.12.2026 22:06:50
+NumberOfMissedRuns : 0
+TaskName           : Lab11-Disk
+TaskPath           :
+PSComputerName     :
+
+PS C:\Windows\System32> Get-Content C:\Users\Админ\disk.log
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 228,30          8,54 FileSystem    C:\                                               WINDOWS\system32
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 228,30          8,55 FileSystem    C:\                                               WINDOWS\system32
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 228,30          8,55 FileSystem    C:\                                               WINDOWS\system32
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 228,30          8,54 FileSystem    C:\                                               WINDOWS\system32
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 228,30          8,54 FileSystem    C:\                                               WINDOWS\system32
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                 228,30          8,54 FileSystem    C:\                                               WINDOWS\system32
+
+PS C:\Windows\System32> Unregister-ScheduledTask Lab11-Disk -Confirm:$false

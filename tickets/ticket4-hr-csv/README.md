@@ -1,31 +1,54 @@
-# Ticket 4 — HR sent a spreadsheet and it is a disaster
+# Ticket 4 — "HR sent a spreadsheet and it is a disaster"
+
+Date: 27.12.2026
 
 ## 1. What was asked
+
 > From: Aliya B. (HR)
 > Subject: staff list
 > Attached is our staff list. I need it by department with totals, and some people are in there twice I think. Also the names look strange in some places. Could you just clean it up? We will need this every month from now on.
 
 ## 2. What was actually needed
-The phrase "every month from now on" means Aliya does not need a one-off manually cleaned spreadsheet — she needs a reusable, portable PowerShell tool that can process any new HR export with no code edits. The request also leaves out which fields are required, how duplicates should be defined (case/whitespace differences), which department spellings are canonical, which date formats are unambiguous, and what to do with unrepairable rows. I would have asked HR for the official department list and date standard; instead, I assumed the canonical departments are `IT`, `Finance`, `HR`, `Sales`, and `Logistics`, accepted `yyyy-MM-dd` and `dd.MM.yyyy`, deduplicated by normalised email (falling back to `EmployeeId`), and flagged unrepairable rows with explicit reasons rather than dropping them silently.
+
+Aliya asked to "just clean it up", but she also wrote **"every month from now on"**. So fixing the table once in Excel wouldn't work — she needs a PowerShell script she can run again every month with new files.
+
+What was missing from the message and what I decided instead:
+- **No hard-coded paths:** I made `-InputPath` and `-OutputDir` mandatory parameters so the script works on any computer, not just mine.
+- **Duplicates:** she said "some people are in there twice", so I deduplicated rows by lowercase email and kept the first row.
+- **Broken rows:** instead of quietly deleting bad rows (missing fields, impossible dates like `31.02.2023`, or bad salary), the script keeps them, marks `NeedsReview = True`, and writes the reason in `IssueReason`.
+- **Department names:** in the raw file the same departments are written differently (`IT`, `it`, `I.T.`, `Information Technology`, `HR`, `hr`, `Human Resources`, `FIN`, `finance`, `Finance`, `ops`, `Ops`, `operations`, `Operations`, `sales`, `SALES`, `Sales`). I mapped them to standard names.
+- **Missing file check:** if the input path does not exist, the script prints a clear error message and exits with code `1` instead of crashing.
 
 ## 3. What I did
-1. Built `Build-StaffReport.ps1` as a reusable tool with mandatory `-InputPath` and `-OutputDir` parameters so no hardcoded local paths appear anywhere in the script.
-2. Added comment-based help (`.SYNOPSIS`, `.DESCRIPTION`, `.PARAMETER`, `.EXAMPLE`) so `Get-Help .\Build-StaffReport.ps1 -Full` works natively.
-3. Added an explicit file-existence check (`Test-Path -Path $InputPath -PathType Leaf`) that prints a clear error message and exits with code `1` instead of throwing a stack trace when the input file is missing.
-4. Normalised whitespace, lowercased emails, mapped department variants via a lookup table, parsed unambiguous dates with `TryParseExact` (`InvariantCulture`), removed duplicates (`2` removed from `25` rows on the local copy), and flagged unrepairable rows (`3` flagged, `20` OK; check: `20 + 3 + 2 = 25`).
-5. Exported `output/staff-clean.csv` with UTF-8 BOM (`Export-Csv -Encoding utf8BOM`) for Excel compatibility and assembled a readable department-grouped HTML report (`output/staff-report.html`) using `ConvertTo-Html -Fragment`.
-6. Tested portability on a partner's machine (`KOMPUTER`, PowerShell 7.7.1) from `C:\Users\Asus\Downloads`, where the script processed `47` rows (`38` OK + `4` flagged + `5` duplicates removed) and wrote both output files without errors.
 
-    .\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output
+1. Checked the real `input/staff-raw.csv` (4,519 bytes, 47 rows, UTF-8 without BOM).
+2. Updated/used `Build-StaffReport.ps1` (8,656 bytes) with:
+   - Comment-based help (`.SYNOPSIS`, `.DESCRIPTION`, `.PARAMETER`, `.EXAMPLE`) so `Get-Help` works.
+   - Mandatory `-InputPath` and `-OutputDir` parameters.
+   - Mapping for IT, HR, Finance, Operations, and Sales.
+   - Date parsing for `yyyy-MM-dd`, `dd.MM.yyyy`, `M/d/yyyy`, and `d/M/yyyy`.
+   - Flagging unrepairable rows instead of dropping them.
+   - Two outputs: `output/staff-clean.csv` and `output/staff-report.html` grouped by department with totals.
+3. Ran it on my machine:
 
-**Why these choices:** Using parameters instead of hardcoded paths allows HR or another colleague to run the script on any machine without editing code. Flagging bad rows instead of deleting them ensures every single input row is accounted for (`25 = 20 OK + 3 flagged + 2 duplicates`).
+```powershell
+.\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output
+```
+
+Output summary (same on my laptop and on my friend's laptop):
+- **Rows in:** `47`
+- **Duplicates removed:** `5`
+- **Unique rows exported:** `42`
+- **Flagged as unrepairable:** `4`
 
 ## 4. Evidence
-* [evidence/get-help-output.txt](evidence/get-help-output.txt) — full output of `Get-Help .\Build-StaffReport.ps1 -Full` proving comment-based help works.
-* [evidence/missing-file-error.txt](evidence/missing-file-error.txt) — output when passed a non-existent CSV path, showing the clean error message and `Exit code: 1`.
-* [evidence/run-on-another-machine.txt](evidence/run-on-another-machine.txt) — output from running the script on a partner's machine (`KOMPUTER`, PowerShell 7.7.1): `Rows in: 47 | duplicates removed: 5 | flagged: 4 | OK: 38`.
-* [output/staff-clean.csv](output/staff-clean.csv) — cleaned CSV export with `Status` and `Issue` columns.
-* [output/staff-report.html](output/staff-report.html) — grouped HTML report with summary counts and flagged rows section.
+
+- [evidence/get-help-output.txt](evidence/get-help-output.txt) — proves `Get-Help .\Build-StaffReport.ps1 -Full` works.
+- [evidence/run-on-another-machine.txt](evidence/run-on-another-machine.txt) — my friend ran the exact same `Build-StaffReport.ps1` (8,656 bytes) on the exact same `staff-raw.csv` (4,519 bytes) on Windows PowerShell 5.1 and got 47 in, 5 duplicates removed, 42 unique, 4 flagged.
+- [evidence/missing-file-error.txt](evidence/missing-file-error.txt) — shows the error message and exit code `1` when the input file doesn't exist.
+- [output/staff-clean.csv](output/staff-clean.csv) — cleaned CSV with 42 unique rows and `NeedsReview`/`IssueReason` columns.
+- [output/staff-report.html](output/staff-report.html) — HTML report grouped by department with totals and highlighted flagged rows.
 
 ## 5. What I would do differently
-In PowerShell, `[Console]::Error.WriteLine` is not captured by `2>&1` redirection inside the same session; next time I would use `Write-Error` cleanly so error redirection works seamlessly in automated tests, and I would remove the obsolete `-NoTypeInformation` switch on `Export-Csv` for PowerShell 7.7+.
+
+At first I accidentally used the wrong CSV file (`staff.csv` from Lab 10 with 25 rows) instead of `staff-raw.csv` from Ticket 4 (47 rows), and tested an older copy of the script on another computer. Next time I will check file sizes and row counts right away before generating reports and screenshots.
